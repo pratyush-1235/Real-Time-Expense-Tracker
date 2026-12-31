@@ -1,23 +1,30 @@
-# Full Stack AI Fianace Platform with Next JS, Supabase, Tailwind, Prisma, Inngest, ArcJet, Shadcn UI Tutorial 🔥🔥
+# Real-Time Expense Tracker
 
-<img width="1470" alt="Screenshot 2024-12-10 at 9 45 45 AM" src="https://github.com/user-attachments/assets/1bc50b85-b421-4122-8ba4-ae68b2b61432">
+This folder contains the Next.js application for the full-stack personal finance platform.
 
-### Make sure to create a `.env` file with following variables -
+## Stack
 
-``
-DATABASE_URL=
-DIRECT_URL=
+Next.js 15, React 19, Clerk, Prisma, PostgreSQL, Google Generative AI, Inngest, Arcjet, Resend, Tailwind CSS, Radix UI, and Recharts.
 
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/onboarding
-NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/onboarding
+## Setup
 
-GEMINI_API_KEY=
+Use Node.js 20+ and npm.
 
-RESEND_API_KEY=
-
-ARCJET_KEY=
+```bash
+npm install
+cp .env.example .env
+npm run dev
 ```
+
+Configure your own provider credentials in `.env`. The required variable names are documented in the template. Do not commit secrets or put server-side credentials in `NEXT_PUBLIC_` variables.
+
+Build and run:
+
+```bash
+npm run build
+npm start
+```
+
+## Security
+
+Before production use, verify per-user authorization for every account and transaction operation, secure database access, configure production Clerk URLs, and test all third-party integrations. Do not use real financial data until those controls have been reviewed.
